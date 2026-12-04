@@ -9,12 +9,16 @@ public record OrderRegisteredEvent(
         int schemaVersion,
         String attendeeId,
         String email,
+        String clientName,
+        String clientLastname,
         Instant occurredAt
 ) {
 
     public static OrderRegisteredEvent create(
             String attendeeId,
-            String email
+            String email,
+            String clientName,
+            String clientLastname
     ) {
         return new OrderRegisteredEvent(
                 UUID.randomUUID(),
@@ -22,6 +26,8 @@ public record OrderRegisteredEvent(
                 1,
                 attendeeId,
                 email,
+                clientName,
+                clientLastname,
                 Instant.now()
         );
     }

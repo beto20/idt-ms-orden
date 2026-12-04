@@ -10,7 +10,7 @@ import java.util.List;
 
 @RequestMapping("api/v1/orders/")
 @RestController
-@CrossOrigin(origins = {"http://localhost:5500", "http://127.0.0.1:5500"})
+@CrossOrigin(origins = {"http://localhost:5500", "http://127.0.0.1:5500", "https://d26bciom6vbxaq.cloudfront.net"})
 public class OrderController {
     @Autowired
     OrderService service;

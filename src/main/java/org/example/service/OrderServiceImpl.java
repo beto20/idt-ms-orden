@@ -86,7 +86,7 @@ public class OrderServiceImpl implements OrderService {
         order.setProducts(products);
         registeredOrders.add(order);
 
-        OrderRegisteredEvent event = OrderRegisteredEvent.create(UUID.randomUUID().toString(), "test_"+UUID.randomUUID()+"_dom@mail.com");
+        OrderRegisteredEvent event = OrderRegisteredEvent.create(UUID.randomUUID().toString(), "test_"+UUID.randomUUID()+"_dom@mail.com", request.getClientName(), request.getClientLastname());
         publisher.publish(event);
 
         return true;
