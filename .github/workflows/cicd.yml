@@ -77,8 +77,6 @@ jobs:
     steps:
       - name: Execute remote SSH commands using password
         uses: appleboy/ssh-action@v1
-        #        env:
-        #          SSH_KEY_PSSW: ${{ secrets.SSH_KEY }}
         with:
           host: ${{ secrets.HOST }}
           username: ubuntu
